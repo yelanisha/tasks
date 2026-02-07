@@ -16,6 +16,13 @@
             <x-input-error :messages="$errors->get('email')" class="mt-2" />
         </div>
 
+        <div class="mt-4">
+            <p class="inp__lable">введите роль</p>
+            <x-text-input id="role_id" class="input" type="text" name="role_id" :value="old('role_id')" required autocomplete="1" />
+            
+            <x-input-error :messages="$errors->get('1')" class="mt-2" />{{-- однерку может еще предстоит поменять --}}
+        </div>
+
         <!-- Password -->
         <div class="mt-4">
             <x-input-label for="password" :value="__('Password')" />
